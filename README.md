@@ -20,3 +20,10 @@ The codebase is organized into six classes to separate game logic, entity state,
 3. Compile the project:
    ```bash
    javac *.java
+```
+   *(Note: If your files include `package proyecto;` at the top and are placed inside a `proyecto` directory, compile from the parent folder using `javac proyecto/*.java`.)*
+4. Run the main class:
+   ```bash
+   java Main
+   ```
+   *(If using `package proyecto;`, run `java proyecto.Main` from the parent folder.)*
