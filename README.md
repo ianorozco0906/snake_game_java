@@ -17,6 +17,6 @@ The codebase is organized into six classes to separate game logic, entity state,
 
 1. Make sure you have a **JDK** (Java Development Kit) installed with `javac` and `java` available.
 2. Open a terminal in the folder containing the `.java` source files.
-3. Compile the project: *(Note: If your files include `package proyecto;` at the top and are placed inside a `proyecto` directory, compile from the parent folder using `javac proyecto/*.java`.)*
-
-4. Run the main class:
+3. Compile the project:
+   ```bash
+   javac *.java
