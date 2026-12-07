@@ -1,6 +1,6 @@
 # Snake Game in Java
 
-Classic **Snake** arcade game built from scratch in Java, applying Object-Oriented Programming (OOP) principles, custom 2D rendering, and keyboard event handling.
+Classic **Snake** arcade game built from scratch in **Java**, applying Object-Oriented Programming (OOP) principles, custom 2D rendering, and keyboard event handling.
 
 ## Project Structure
 
@@ -19,3 +19,4 @@ The codebase is organized into six classes to separate game logic, entity state,
 2. Open a terminal in the folder containing the `.java` source files.
 3. Compile the project:
    ```bash
+   javac *.java
